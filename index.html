@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natnael Tamirat</title>
+<meta name="description" content="Natnael Tamirat, junior full-stack developer in Addis Ababa. React, Node.js, Express and MySQL, including an AI chat app built on the Gemini API.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231459c7'/%3E%3Cpath d='M9 24V8l14 16V8' fill='none' stroke='%23ffd23f' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Noto+Sans+Ethiopic:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="hero" id="top">
+  <nav class="band" aria-label="Main">
+    <a class="name" href="#top">Natnael Tamirat</a>
+    <a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="band intro">
+    <div>
+      <h1>Natnael Tamirat</h1>
+      <p class="role">Junior full-stack developer in Addis Ababa</p>
+    </div>
+    <div>
+      <p>I build React frontends and the Node.js, Express and MySQL APIs behind them, including an AI chat app that runs on Gemini.</p>
+      <p class="btns"><a class="btn" href="#work">See projects</a><a class="btn line" href="Natnael-Tamirat-CV.pdf" download>Download CV</a></p>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 470" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration: a blue and white minibus taxi driving past the Addis Ababa skyline, with hills behind and yellow Meskel daisies in front">
+    <defs><linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6eefb"/><stop offset="1" stop-color="#8fc3e6"/></linearGradient></defs>
+    <circle cx="1060" cy="76" r="54" fill="var(--sun)"/>
+    <path fill="var(--h1)" d="M0 210C140 130 260 120 390 180S620 90 780 130s230 80 360 20 210-40 300 10v310H0z"/>
+    <path fill="var(--h2)" d="M0 270c130-70 250-50 380-10s260-70 420-40 250 60 380 10 180-20 260 0v240H0z"/>
+    <g id="city"></g>
+    <path fill="var(--h3)" d="M0 352q360-22 720-6t720-8v132H0z"/>
+    <path fill="var(--road)" d="M0 366h1440v62H0z"/>
+    <path stroke="#fff" stroke-opacity=".75" stroke-width="4" stroke-dasharray="46 34" d="M0 399h1440"/>
+    <g class="taxi"><g transform="translate(600 262)">
+      <ellipse cx="135" cy="143" rx="150" ry="9" fill="#000" opacity=".28"/>
+      <path fill="#fff" d="M14 74V26Q14 6 36 6h142q18 0 30 14l38 48 10 6z"/>
+      <path fill="#dbe4ee" d="M14 60h226l8 14H14z"/>
+      <path fill="#1459c7" d="M10 72h238q22 4 24 26v26q0 8-8 8H18q-8 0-8-8z"/>
+      <path fill="#0d429b" d="M10 112h262v12q0 8-8 8H18q-8 0-8-8z"/>
+      <path fill="url(#win)" d="M28 24q0-6 6-6h36v38H28zM80 18h48v38H80zM138 18h36q12 0 20 9l24 29h-80z"/>
+      <path fill="#fff" opacity=".55" d="M90 18h12L88 56h-8V44zM150 18h12l-14 38h-10v-6z"/>
+      <path stroke="#0d429b" stroke-width="2" fill="none" d="M133 14v112M75 74v52"/>
+      <path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M118 84h10M140 84h10"/>
+      <rect x="258" y="88" width="13" height="16" rx="5" fill="#ffe68a"/><rect x="9" y="84" width="7" height="18" rx="3" fill="#d8322c"/>
+      <path fill="#8b98a8" d="M252 118h26v8h-26zM4 118h22v8H4zM50 0h110v6H50z"/>
+      <g id="wheels"></g>
+    </g></g>
+    <path fill="var(--h4)" d="M0 432q200-16 420-6t480-4 540 2v46H0z"/>
+    <g id="daisies"></g>
+  </svg>
+</header>
+
+<main>
+<section class="band" id="work">
+  <h2>AI chat application</h2>
+  <div class="two">
+    <div>
+      <p class="lead">A full-stack GPT clone. You send a prompt, Gemini answers, and the conversation is still there when you come back.</p>
+      <ul>
+        <li>REST API in Express, split into routes, controllers and services</li>
+        <li>Every message stored in MySQL with a user or assistant role</li>
+        <li>Recent history rebuilt on each request, so the model keeps context</li>
+        <li>Server-side input validation and centralised error-handling middleware</li>
+        <li>React frontend with hooks, reusable components, CSS Modules and Axios</li>
+        <li>API keys kept out of the codebase with environment variables</li>
+      </ul>
+      <p class="tags">React, Node.js, Express, MySQL, Gemini API</p>
+      <a class="btn blue" href="https://github.com/Nath-10/GPT_CLONE-simple-version">View the code on GitHub</a>
+    </div>
+    <div class="route">
+      <h3>What happens to one message</h3>
+      <ol id="stops">
+        <li><b>React</b>Axios posts your question to the API.</li>
+        <li><b>Express</b>The route hands it to a controller, then a service.</li>
+        <li><b>Validation</b>An empty question is turned away here.</li>
+        <li><b>MySQL</b>The last 10 messages are loaded for context.</li>
+        <li><b>Gemini API</b>History and question go in, an answer comes out.</li>
+        <li><b>Saved and returned</b>Both messages are stored and the reply appears.</li>
+      </ol>
+      <button class="btn" id="send" type="button">Follow a message</button>
+    </div>
+  </div>
+</section>
+
+<section class="tube">
+  <div class="band">
+  <h2>YouTube channel dashboard</h2>
+  <div class="two">
+    <div>
+      <p class="lead">A React app that pulls a channel's videos from the YouTube Data API and makes them quick to search.</p>
+      <ul>
+        <li>Videos fetched with async/await, with a loading state and error handling</li>
+        <li>Live search filtering and an empty-results message</li>
+        <li>Dark and light themes through React Context</li>
+        <li>Responsive CSS grid with a sticky search and theme bar</li>
+      </ul>
+      <p class="tags">React, YouTube Data API, Context API</p>
+      <a class="btn" href="https://github.com/Nath-10/react-youtube-explorer">View the code on GitHub</a>
+    </div>
+    <div>
+      <div class="demo" id="demo">
+        <div class="bar"><input id="q" type="search" placeholder="Search videos" aria-label="Search sample videos"><button id="theme" type="button" aria-pressed="false">Dark</button></div>
+        <div class="grid" id="vids" aria-live="polite"></div>
+      </div>
+      <p class="note">A small sketch of the idea with made-up videos, not the app itself. Try searching.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Frontend</dt><dd>React.js, React Hooks, Context API, React Router, JavaScript (ES6+), HTML, CSS, CSS Modules</dd></div>
+    <div><dt>Backend and databases</dt><dd>Node.js, Express.js, MySQL</dd></div>
+    <div><dt>API and architecture</dt><dd>RESTful API design, layered structure (routes, controllers, services), middleware, input validation, error handling, third-party APIs (Gemini, YouTube Data)</dd></div>
+    <div><dt>AI</dt><dd>Gemini API, conversation history management for chat context</dd></div>
+    <div><dt>Tools and practices</dt><dd>Git, GitHub, Postman for manual API testing, npm, Vite, environment variables for secrets</dd></div>
+  </dl>
+</section>
+
+<section class="sun" id="education">
+  <div class="band">
+  <h2>Education</h2>
+  <div class="three">
+    <div><h3>BSc in Computer Science</h3><p>St. Mary's University, Addis Ababa<br>Final-year undergraduate, graduating July 2027</p></div>
+    <div><h3>AI-powered web development course</h3><p>Evangadi Tech<br>In progress</p></div>
+    <div><h3>Languages</h3><p>English<br>Amharic <span lang="am">አማርኛ</span></p></div>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="band">
+  <h2>Get in touch</h2>
+  <div class="three">
+    <div><h3>Email</h3><a href="mailto:nathnaielbetemariam@gmail.com">nathnaielbetemariam<wbr>@gmail.com</a></div>
+    <div><h3>GitHub</h3><a href="https://github.com/Nath-10">github.com/Nath-10</a></div>
+  </div>
+  <p class="end"><span>Natnael Tamirat, Addis Ababa, Ethiopia</span><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
